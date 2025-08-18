@@ -1,7 +1,6 @@
 <?php
 
 use App\Http\Controllers\acceptanceController;
-use App\Http\Controllers\application2Controller;
 use App\Http\Controllers\extensionController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\applicationController;
