@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\acceptanceController;
+use App\Http\Controllers\application2Controller;
 use App\Http\Controllers\extensionController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\applicationController;
@@ -23,3 +25,7 @@ Route::get('/application', [applicationController::class, 'create'])->name('acce
 Route::post('/application', [applicationController::class, 'store'])->name('acceptance.kaydet');
 
 Route::get('/acceptance', [applicationController::class, 'index'])->name('application.index');
+
+Route::get('/acceptance', [acceptanceController::class, 'index'])->name('kabul.index');
+Route::post('/acceptance/query', [acceptanceController::class, 'sorgula'])->name('kabul.sorgula');
+
