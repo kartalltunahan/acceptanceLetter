@@ -15,7 +15,7 @@
 
             <div>
                 <span class="font-semibold">📞 Telefon:</span>
-                <p class="text-gray-700">+90 543 565 9735</p>
+                <p class="text-gray-700">-</p>
             </div>
 
             <div>
